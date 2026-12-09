@@ -1,7 +1,7 @@
 package Assign2;
 
 public class EmployeeSalary {
-	String name = "sherin";
+	String name = "shanish";
 	double salary;
 	double total;
 	
